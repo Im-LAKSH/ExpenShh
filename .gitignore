@@ -1,0 +1,23 @@
+# Build outputs
+target/
+*.class
+
+# IDE and Editor files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs and scratch data
+*.log
+scratch/
+.env
+
+# Environment configuration overrides
+*.local

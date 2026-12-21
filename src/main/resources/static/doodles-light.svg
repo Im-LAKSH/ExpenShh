@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480" fill="none" stroke="#5c574d" stroke-opacity="0.11" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- ₹ Coin sketch -->
+  <g transform="translate(36 62) rotate(-13)">
+    <circle cx="22" cy="22" r="19"/>
+    <circle cx="22" cy="22" r="14" stroke-dasharray="3 3"/>
+    <path d="M16 14h12M16 19h12M23 14c0 5-3 7-7 7l8 10"/>
+  </g>
+  <!-- Receipt slip -->
+  <g transform="translate(152 24) rotate(8)">
+    <path d="M4 2h30v42l-4-3-4 3-5-3-5 3-4-3-4 3-4-3z"/>
+    <line x1="10" y1="12" x2="27" y2="12"/>
+    <line x1="10" y1="19" x2="23" y2="19"/>
+    <line x1="10" y1="26" x2="27" y2="26"/>
+    <line x1="10" y1="34" x2="18" y2="34"/>
+  </g>
+  <!-- Coffee cup -->
+  <g transform="translate(274 28) rotate(-7)">
+    <path d="M6 20h26l-2.5 21a3.5 3.5 0 0 1-3.5 3H12a3.5 3.5 0 0 1-3.5-3z"/>
+    <path d="M31 24h4a4.5 4.5 0 0 1 0 9h-4.5"/>
+    <path d="M13 13c0-3 2.5-3 2.5-6M20 13c0-3 2.5-3 2.5-6"/>
+  </g>
+  <!-- Card -->
+  <g transform="translate(382 48) rotate(11)">
+    <rect x="2" y="6" width="50" height="32" rx="4"/>
+    <line x1="2" y1="16" x2="52" y2="16"/>
+    <rect x="9" y="23" width="10" height="7" rx="1"/>
+    <line x1="26" y1="27" x2="43" y2="27" stroke-dasharray="2.5 2.5"/>
+  </g>
+  <!-- Mini ledger chart -->
+  <g transform="translate(120 138) rotate(-10)">
+    <path d="M4 38h40"/>
+    <rect x="8" y="24" width="7" height="14"/>
+    <rect x="20" y="14" width="7" height="24"/>
+    <rect x="32" y="7" width="7" height="31"/>
+  </g>
+  <!-- Hand-drawn squiggle / ink flourish -->
+  <path d="M214 114c10-9 18 7 28-2s16 5 24-4" stroke-width="1.4"/>
+  <path d="M356 172c11-7 17 8 27 0s15 6 24-3" stroke-width="1.4"/>
+  <path d="M28 312c12-10 20 8 30-2s17 7 26-3" stroke-width="1.4"/>
+  <!-- Shopping tote -->
+  <g transform="translate(278 148) rotate(12)">
+    <path d="M8 16h28l2.5 26a3 3 0 0 1-3 3H8.5a3 3 0 0 1-3-3z"/>
+    <path d="M15 16v-4a7 7 0 0 1 14 0v4"/>
+  </g>
+  <!-- Wallet -->
+  <g transform="translate(24 198) rotate(6)">
+    <path d="M6 14h36a3.5 3.5 0 0 1 3.5 3.5v22A3.5 3.5 0 0 1 42 43H6a3.5 3.5 0 0 1-3.5-3.5V10a3.5 3.5 0 0 1 3.5-3.5h28v7.5"/>
+    <rect x="34" y="24" width="12" height="9" rx="2"/>
+  </g>
+  <!-- Piggy bank -->
+  <g transform="translate(362 222) rotate(-6)">
+    <ellipse cx="28" cy="26" rx="19" ry="14"/>
+    <path d="M46 24h5v5h-5"/>
+    <path d="M15 15l-4-6 9 3"/>
+    <line x1="18" y1="38" x2="17" y2="44"/>
+    <line x1="36" y1="38" x2="37" y2="44"/>
+    <line x1="24" y1="16" x2="32" y2="16"/>
+  </g>
+  <!-- Calculator -->
+  <g transform="translate(148 250) rotate(9)">
+    <rect x="4" y="2" width="32" height="42" rx="4"/>
+    <rect x="9" y="8" width="22" height="9" rx="1.5"/>
+    <circle cx="13" cy="24" r="1.2"/>
+    <circle cx="20" cy="24" r="1.2"/>
+    <circle cx="27" cy="24" r="1.2"/>
+    <circle cx="13" cy="31" r="1.2"/>
+    <circle cx="20" cy="31" r="1.2"/>
+    <circle cx="27" cy="31" r="1.2"/>
+    <line x1="11" y1="38" x2="29" y2="38"/>
+  </g>
+  <!-- Price tag -->
+  <g transform="translate(248 274) rotate(-17)">
+    <path d="M4 11l14-7h18v18L22 36 4 18z"/>
+    <circle cx="28" cy="12" r="2.6"/>
+  </g>
+  <!-- Pie sketch -->
+  <g transform="translate(46 356) rotate(9)">
+    <circle cx="22" cy="22" r="17"/>
+    <path d="M22 5v17l12 12"/>
+    <path d="M22 22l-13 10"/>
+  </g>
+  <!-- Notebook -->
+  <g transform="translate(166 374) rotate(-8)">
+    <path d="M4 8c5-2.5 13-1.5 18 2v28c-5-3.5-13-4.5-18-2z"/>
+    <path d="M40 8c-5-2.5-13-1.5-18 2v28c5-3.5 13-4.5 18-2z"/>
+    <line x1="9" y1="18" x2="17" y2="19"/>
+    <line x1="27" y1="19" x2="35" y2="18"/>
+  </g>
+  <!-- Percent -->
+  <g transform="translate(292 368) rotate(14)">
+    <line x1="8" y1="30" x2="30" y2="8"/>
+    <circle cx="11" cy="11" r="4"/>
+    <circle cx="27" cy="27" r="4"/>
+  </g>
+  <!-- Paper plane -->
+  <g transform="translate(384 352) rotate(-11)">
+    <path d="M2 20L44 4 30 40 20 25z"/>
+    <line x1="44" y1="4" x2="20" y2="25"/>
+  </g>
+  <!-- Pencil tick marks & margin notes -->
+  <path d="M98 106l5 5M103 106l-5 5"/>
+  <path d="M332 108l5 5M337 108l-5 5"/>
+  <path d="M308 228l5 5M313 228l-5 5"/>
+  <path d="M36 286l4 4M40 286l-4 4"/>
+  <path d="M242 432l5 5M247 432l-5 5"/>
+  <path d="M442 434l4 4M446 434l-4 4"/>
+  <path d="M412 132c0-4 3-7 7-7M420 138l1 0"/>
+</svg>
